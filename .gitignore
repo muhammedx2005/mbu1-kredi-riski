@@ -1,0 +1,16 @@
+# Python önbellek ve test dosyaları
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Sanal ortamlar
+.venv/
+venv/
+
+# Büyük ham veri ve eğitilmiş model paketi
+data/credit_risk_dataset.csv
+en_iyi_model.pkl
+
+# Jupyter ve editör geçici dosyaları
+.ipynb_checkpoints/
+.vscode/
