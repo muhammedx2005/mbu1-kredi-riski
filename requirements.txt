@@ -5,3 +5,5 @@ xgboost
 joblib
 pytest
 matplotlib
+streamlit
+shap
